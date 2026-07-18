@@ -2,6 +2,9 @@
 /projects/*
 !/projects/.gitkeep
 
+# worktree-run.sh 가 만드는 임시 worktree
+/.worktrees/
+
 # os / logs
 .DS_Store
 *.log
