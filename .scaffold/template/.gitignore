@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+.venv/
+__pycache__/
+
+# build output
+dist/
+build/
+*.egg-info/
+
+# env & secrets
+.env
+.env.*
+
+# logs & os
+*.log
+.DS_Store

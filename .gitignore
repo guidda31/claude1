@@ -1,0 +1,7 @@
+# 파생 프로젝트는 각자 독립 git 저장소이므로 루트 repo 에서는 추적하지 않는다.
+/projects/*
+!/projects/.gitkeep
+
+# os / logs
+.DS_Store
+*.log
